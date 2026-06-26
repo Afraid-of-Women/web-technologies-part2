@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 5 task 3</title>
+    <style>
+        .clock {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        table {
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="block">
+        <h2>1. Цифровий годинник</h2>
+        <div id="clock-display" class="clock">00:00:00</div>
+    </div>
+
+    <div class="block">
+        <h2>2. Таймер зворотного відліку</h2>
+        <label>Виберіть дату та час закінчення:</label>
+        <input type="datetime-local" id="countdown-input">
+        <button id="countdown-btn">Запустити таймер</button>
+        <p id="countdown-result">Таймер не запущено</p>
+    </div>
+
+    <div class="block">
+        <h2>3. Календар</h2>
+        <label>Виберіть місяць та рік:</label>
+        <input type="month" id="calendar-input">
+        <button id="calendar-btn">Показати календар</button>
+        
+        <h3 id="calendar-title"></h3>
+        <table id="calendar-table">
+            <thead>
+                <tr>
+                    <th>Пн</th><th>Вв</th><th>Ср</th><th>Чт</th><th>Пт</th><th>Сб</th><th>Нд</th>
+                </tr>
+            </thead>
+            <tbody id="calendar-body">
+                </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h2>4. Скільки залишилось до Дня Народження</h2>
+        <label>Виберіть дату вашого народження (будь-який рік):</label>
+        <input type="date" id="birthday-input">
+        <button id="birthday-btn">Порахувати час</button>
+        <p id="birthday-result">Введіть дату</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 6 task 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Мої завдання</h1>
+
+        <form id="add-form">
+            <input type="text" id="task-input" placeholder="Введіть завдання..." required>
+            <button type="submit" class="btn add-btn">Додати</button>
+        </form>
+
+        <div class="sort-box">
+            <label>Сортувати:</label>
+            <select id="sort-select">
+                <option value="new">Спочатку нові</option>
+                <option value="old">Спочатку старі</option>
+                <option value="done">За виконанням</option>
+            </select>
+        </div>
+
+        <ul id="task-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

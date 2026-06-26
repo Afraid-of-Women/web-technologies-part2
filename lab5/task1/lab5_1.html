@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 5 task 1</title>
+    <style>
+        .lamp { width: 80px; height: 80px; border: 2px solid black; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 10px 0; font-weight: bold; }
+        .off { background-color: gray; color: white; opacity: 1; }
+        .on-regular { background-color: yellow; color: black; }
+        .on-eco { background-color: lightblue; color: black; }
+        .on-led { background-color: white; border-color: gold; color: black; }
+    </style>
+</head>
+<body>
+
+        <div id="lamp-block" class="lamp off">Викл</div>
+        <p id="lamp-text">Стан: Вимкнено</p>
+        <button id="btn-toggle">Включити</button>
+        <select id="select-type">
+            <option value="regular">Звичайна</option>
+            <option value="eco">Енергозберігаюча</option>
+            <option value="led">Світлодіодна</option>
+        </select>
+        <button id="btn-bright">Яскравість</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 5 task 2</title>
+    <style>
+        .light { width: 40px; height: 40px; border-radius: 50%; background-color: black; margin: 5px; }
+        .active-red { background-color: red; }
+        .active-yellow { background-color: yellow; }
+        .active-green { background-color: green; }
+    </style>
+</head>
+<body>
+    <div style="display: flex;">
+        <div id="r-light" class="light"></div>
+        <div id="y-light" class="light"></div>
+        <div id="g-light" class="light"></div>
+    </div>
+    <p id="traffic-text">Стан: Вимкнено</p>
+    
+    <button id="btn-next">Наступний колір</button>
+    <button id="btn-time">Змінити таймінги</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

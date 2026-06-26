@@ -1,0 +1,89 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+body { background-color: white; color: black; }
+
+.header {
+    background-color: darkgrey; color: white;
+    padding: 20px; display: flex;
+    justify-content: space-between; align-items: center;
+}
+
+.container {
+    display: flex; flex-wrap: wrap;
+    padding: 20px; gap: 20px;
+}
+
+.controls {
+    flex: 1; min-width: 250px;
+    background: white; padding: 20px;
+    border-radius: 8px; box-shadow: 0 2px 5px black;
+    align-self: flex-start;
+}
+
+.controls h3 { margin: 15px 0 10px; font-size: 16px; }
+
+.btn {
+    padding: 8px 12px; margin-bottom: 5px; margin-right: 5px;
+    border: none; border-radius: 4px;
+    cursor: pointer; transition: background-color 0.2s;
+    background-color: lightgrey; width: 100%; text-align: left;
+}
+.btn:hover { background-color: grey; }
+.btn.primary-btn { background-color: greenyellow; color: white; text-align: center; font-weight: bold; }
+.btn.primary-btn:hover { background-color: green; }
+.btn.reset-btn { background-color: lightcoral; color: white; }
+.btn.reset-btn:hover { background-color: red; }
+
+.products-section { flex: 3; min-width: 300px; }
+.empty-message { text-align: center; color: grey; margin-top: 50px; display: none; }
+
+.product-list {
+    list-style: none; display: flex;
+    flex-wrap: wrap; gap: 20px;
+}
+
+.product-card {
+    background: white; width: 250px;
+    border-radius: 8px; overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex; flex-direction: column;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.product-card img { width: 100%; height: 200px; object-fit: cover; }
+.card-content { padding: 15px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1; }
+.prod-id { font-size: 10px; color: lightgrey; }
+.prod-name { font-size: 18px; font-weight: bold; }
+.prod-price { color: #27ae60; font-size: 18px; font-weight: bold; }
+.prod-cat { display: inline-block; background: lightgrey; padding: 3px 8px; border-radius: 12px; font-size: 12px; align-self: flex-start;}
+
+.card-actions { display: flex; gap: 10px; margin-top: auto; }
+.card-actions button { flex: 1; padding: 8px; border: none; border-radius: 4px; cursor: pointer; color: white;}
+.btn-edit { background-color: orange; }
+.btn-delete { background-color: red; }
+
+.modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 10;
+}
+.modal-overlay.hidden { display: none; }
+
+.modal-content {
+    background: white; padding: 20px;
+    border-radius: 8px; width: 400px; max-width: 90%;
+    animation: slideDown 0.3s ease-out;
+}
+.form-group { margin-bottom: 15px; display: flex; flex-direction: column; gap: 5px; }
+.form-group input, .form-group select { padding: 8px; border: 1px solid lightgrey; border-radius: 4px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+
+.snackbar {
+    visibility: hidden; min-width: 250px;
+    background-color: black; color: white;
+    text-align: center; border-radius: 4px;
+    padding: 16px; position: fixed;
+    z-index: 100; right: 20px; bottom: 30px;
+    transform: translateX(120%); transition: transform 0.4s ease-out, visibility 0.4s;
+}
+.snackbar.show { visibility: visible; transform: translateX(0); }

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 5 task 4</title>
+    <style>
+        input { margin: 3px 0; padding: 4px; display: block; }
+        button { margin-top: 5px; padding: 4px 8px; }
+    </style>
+</head>
+<body>
+        <p>Додати/Оновити товар:</p>
+        <input type="text" id="p-id" placeholder="ID (напр. 1)">
+        <input type="text" id="p-name" placeholder="Назва">
+        <input type="number" id="p-price" placeholder="Ціна">
+        <input type="number" id="p-qty" placeholder="Кількість">
+        <button id="btn-add-p">Зберегти товар</button>
+        <hr>
+        <input type="text" id="p-search" placeholder="Пошук за назвою">
+        <button id="btn-search-p">Знайти</button>
+        <input type="text" id="p-del" placeholder="ID для видалення">
+        <button id="btn-del-p">Видалити</button>
+        <hr>
+        <input type="text" id="p-order-id" placeholder="ID для замовлення">
+        <button id="btn-order-p">Купити 1 шт</button>
+        <h3>Товари в магазині:</h3>
+        <pre id="shop-view"></pre>
+    <script src="script.js"></script>
+</body>
+</html>
